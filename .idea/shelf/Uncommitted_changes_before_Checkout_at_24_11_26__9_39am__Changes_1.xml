@@ -1,0 +1,14 @@
+<changelist name="Uncommitted_changes_before_Checkout_at_24_11_26,_9_39 am_[Changes]1" date="1795493343731" recycled="true" deleted="true">
+  <option name="PATH" value="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Checkout_at_24_11_26,_9_39 am_[Changes]1/shelved.patch" />
+  <option name="DESCRIPTION" value="Uncommitted changes before Checkout at 24/11/26, 9:39 am [Changes]" />
+  <binary>
+    <option name="BEFORE_PATH" value="out/production/Bridgelabz-Training-2Y/Stack/main.class" />
+    <option name="AFTER_PATH" value="out/production/Bridgelabz-Training-2Y/Stack/main.class" />
+    <option name="SHELVED_PATH" value="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Checkout_at_24_11_26,_9_39 am_[Changes]1/main.class" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="out/production/Bridgelabz-Training-2Y/Stack/Stackops.class" />
+    <option name="AFTER_PATH" value="out/production/Bridgelabz-Training-2Y/Stack/Stackops.class" />
+    <option name="SHELVED_PATH" value="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Checkout_at_24_11_26,_9_39 am_[Changes]1/Stackops.class" />
+  </binary>
+</changelist>
